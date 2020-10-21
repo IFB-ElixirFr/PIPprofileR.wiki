@@ -1,10 +1,10 @@
-# Import an annotation file
-
 PIPprofileR is able to use an annotation file to allow :
 - the specific search of a PIP profile for a given feature ([documentation](https://github.com/IFB-ElixirFr/PIPprofileR/wiki/Feature-filters)) ;
 - Enrich the exploration of the PIP profile over the complete sequence ([documentation](https://github.com/IFB-ElixirFr/PIPprofileR/wiki/PIP-profile-exploration)). 
 
-## Type files
+## Import an annotation file
+
+### Type files
 
 The application is able to import several types of annotation files: 
 - GFF3, GFF2/GTF (more information about the format: [here](https://www.ensembl.org/info/website/upload/gff.html)) 
@@ -17,7 +17,7 @@ The application is able to import several types of annotation files:
 </figure>
 </p>
 
-## Preview
+### Preview
 When you import an annotation file as a GGF3 file (available [here](https://github.com/IFB-ElixirFr/PIPprofileR/blob/main/dataExample/GCF_009858895.2_ASM985889v3_genomic.gff)), a preview of the import is offered (Figure 2). 
 
 <p align="center">
@@ -27,7 +27,7 @@ When you import an annotation file as a GGF3 file (available [here](https://gith
 </figure>
 </p>
 
-## Import error
+### Import error
 
 This preview represents exactly how the application will read the file and therefore allows to anticipate possible reading problems. An example is shown in figure 3 with the reading of a file containing sequences in fasta format. You can get more help by clicking on "more" (scroll down figure 3). To test this functionality, you have at your disposal an error file: [here](https://github.com/IFB-ElixirFr/PIPprofileR/blob/main/dataExample/error.gff). 
 
@@ -38,7 +38,7 @@ This preview represents exactly how the application will read the file and there
 </figure>
 </p>
 
-# Explore annotation 
+## Explore annotation 
 
 When the annotation file has been imported, a new tab appears in the sidebar: `Annotation`.
 
