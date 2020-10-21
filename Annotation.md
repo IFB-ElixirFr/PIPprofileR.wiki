@@ -1,7 +1,7 @@
 # Import an annotation file
 
 PIPprofileR is able to use an annotation file to allow :
-- the specific search of a PIP profile for a given feature ;
+- the specific search of a PIP profile for a given feature (https://github.com/IFB-ElixirFr/PIPprofileR/wiki/Feature-filters);
 - Enrich the exploration of the PIP profile over the complete sequence. 
 
 ## Type files
